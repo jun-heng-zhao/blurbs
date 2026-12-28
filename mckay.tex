@@ -190,7 +190,10 @@ the set of non-zero squares of $\F_p^\times$,
 is a normal subgroup of index two. After identifying $\F_p^\times/K$ with $\{1,-1\}$,
 the canonical map
 $\F_p^{\times}\to\F_p^{\times}/K$ is 
-called the \emph{Legendre symbol}. It follows that 
+called the \emph{Legendre symbol}. We write
+$\legendre{a}{p}$ for the image of $a\in\F_p^\times$
+under this map. It follows that
+It follows that 
 \[
 \legendre{a}{p}=\begin{cases}
 	1 & \text{if $a$ is a non-zero square},\\
@@ -288,7 +291,8 @@ present a group-theoretic proof of \emph{quadratic reciprocity}.
 \begin{proof}
 	For $a\in\F_q$, let $\chi(a)=\legendre{a}{q}$. 
 	Let \[
-		S_n=\sum_{x_1+\cdots+x_n=1}\chi(x_1\cdots x_n).
+S_n=\sum_{x_1+\cdots+x_n=1}\chi(x_1\cdots x_n)
+=\sum_{x_1+\cdots+x_n=1}\chi(x_1)\cdots\chi(x_n).
 	\]
 	By Theorem~\ref{thm:weights} with 
 	$G=\F_q$, $z=1$ and $f(a)=\chi(a)$, we obtain that 
@@ -323,6 +327,9 @@ by Eisenstein. In fact, the sums $S_n$ already
 appear in a paper of Victor Am\'ed\'ee Lebesgue
 published in 1847.
 
+\section*{Acknowledgments}
+
+I thank Darij Grinberg for comments and suggestions.
 
 \bibliographystyle{abbrv}
 \bibliography{refs}
